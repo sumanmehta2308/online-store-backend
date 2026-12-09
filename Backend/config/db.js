@@ -1,6 +1,7 @@
 import { MongoClient } from "mongodb";
 const uri = process.env.MONGO_URI;
 const dbName = process.env.DB_NAME || "Sharpener_Practice";
+console.log("MONGO_URI value:", process.env.MONGO_URI);
 let cachedClient = null;
 let cachedDb = null;
 let connectionPromise = null;
